@@ -40,12 +40,6 @@ jobs:
       - name: Run tests with all features
         run: cargo test --all-features
 
-      # - name: publish crates
-      #   uses: katyo/publish-crates@v2
-      #   with:
-      #     # crates.io registry token
-      #     registry-token: ${{ secrets.crates_io }}
-
       - name: publish crates dry run
         run: |
           cargo login ${{ secrets.crates_io }}
